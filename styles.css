@@ -1,1 +1,115 @@
-/* your code here */
+body{
+background:#12d18e;
+font-family:Arial;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.product{
+display:flex;
+background:white;
+border-radius:10px;
+width:900px;
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+.product__photo{
+width:45%;
+}
+
+.photo-container{
+background:#a3e635;
+padding:20px;
+border-radius:10px 0 0 10px;
+}
+
+.photo-main{
+position:relative;
+text-align:center;
+}
+
+.photo-main img{
+width:100%;
+}
+
+.controls{
+position:absolute;
+top:10px;
+left:10px;
+color:white;
+font-size:20px;
+display:flex;
+gap:10px;
+}
+
+.photo-album ul{
+display:flex;
+justify-content:center;
+list-style:none;
+padding:10px;
+}
+
+.photo-album li{
+margin:5px;
+}
+
+.photo-album img{
+width:50px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+.product__info{
+padding:30px;
+width:55%;
+}
+
+.title h1{
+margin:0;
+}
+
+.title span{
+color:gray;
+font-size:12px;
+}
+
+.price{
+font-size:30px;
+color:#ff3d3d;
+margin:20px 0;
+}
+
+.variant ul{
+display:flex;
+list-style:none;
+padding:0;
+}
+
+.variant li{
+margin-right:10px;
+}
+
+.variant img{
+width:40px;
+}
+
+.description h3{
+margin-top:20px;
+}
+
+.description ul{
+padding-left:20px;
+}
+
+button{
+margin-top:20px;
+padding:12px 25px;
+background:#ff3d3d;
+border:none;
+color:white;
+border-radius:6px;
+font-weight:bold;
+cursor:pointer;
+}
